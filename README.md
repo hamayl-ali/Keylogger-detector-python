@@ -155,6 +155,6 @@ Do not use this project for unauthorized monitoring or malicious activities.
 
 # 👨‍💻 Author
 
-Hamayl Ali
+Hamayl Ali.
 
 GitHub: https://github.com/hamayl-ali
